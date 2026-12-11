@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>local.panel-control.audio</string>
+  <key>CFBundleName</key><string>panel-audio</string>
+  <key>NSAudioCaptureUsageDescription</key><string>El panel de control ajusta el volumen de cada app.</string>
+</dict>
+</plist>

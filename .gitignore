@@ -1,0 +1,10 @@
+node_modules/
+dist/
+# Tokens (hash), códigos de emparejado e historial local: nunca al repo
+data/
+.DS_Store
+# Modelo VRoid: uso personal, no redistribuir
+web/public/avatar/*.vrm
+tts/.venv/
+tts/models/
+audio/bin/

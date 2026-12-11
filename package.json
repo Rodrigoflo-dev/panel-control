@@ -1,0 +1,30 @@
+{
+  "name": "panel-control",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:web": "vite web",
+    "build": "vite build web",
+    "start": "node src/server/index.ts",
+    "pair": "node scripts/pair.ts",
+    "service": "node scripts/service.ts",
+    "typecheck": "tsc --noEmit",
+    "audio:build": "sh audio/build.sh"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@pixiv/three-vrm": "^3.6.1",
+    "fastify": "^5.12.8",
+    "lucide": "^1.89.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
